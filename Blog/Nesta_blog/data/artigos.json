@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "titulo": "Como montar um prato equilibrado no dia a dia",
+        "resumo": "Aprenda a distribuir proteínas, carboidratos complexos, fibras e gorduras boas de forma prática sem precisar pesar cada alimento",
+        "autor": "Dra. Camila Rocha",
+        "dataPublicacao": "2026-11-12",
+        "conteudo": "Montar uma refeição nutritiva não exige cálculos complexos. Uma regra visual eficiente é dividir o prato em partes: metade preenchida com vegetais crus e cozidos variados para garantir fibras e micronutrientes; um quarto dedicado a proteínas magras(como ovos, frango, peixes ou leguminosas como feijão e lentilha); e o último quarto reservado para carboidratos de boa qualidade, como arroz integral, batata-doce ou mandioca. Finalize com uma fonte de gordura boa, como um fio de azeite de oliva extravirgem"
+    },
+    {
+        "id": "2",
+        "titulo": "Mitos e verdades sobre o consumo de carboidratos à noite",
+        "resumo": "Entenda como o metabolismo funciona durante o sono e por que o contexto calórico total importa mais do que o relógio",
+        "autor": "Lucas Ferreira",
+        "dataPublicacao": "2026-11-19",
+        "conteudo": "Um dos maiores mitos da nutrição é que comer carboidratos após as 18h engorda automaticamente. O ganho ou perda de peso depende do balanço energético ao longo de todo o dia e da qualidade dos alimentos escolhidos. Inclusive, incluir uma porção moderada de carboidratos complexos no jantar - como aveia, frutas ou raízes - auxilia na produção de serotonina e melatonina, melhorando a qualidade do sono e evitando episódios de compulsão alimentar"
+    },
+    {
+        "id": "3",
+        "titulo": "Hidratação inteligente: além dos dois litros de água por dia",
+        "resumo": "Descubra como calcular sua necessidade hídrica real e o papel dos alimentos ricos em água na disposição diária",
+        "autor": "Dra. Camila Rocha",
+        "dataPublicacao": "2026-11-26",
+        "conteudo": "A recomendação genérica de dois litros de água por dia não atende a todas as pessoas. O cálculo mais usado na prática clínica considera cerca de 35ml de água por quilo de peso corporal, ajustado conforme o clima e a intensidade de atividade física. Além da água pura, frutas como melancia, laranja, abacaxi e vegetais como pepino e alface contribuem significativamente para manter o equilíbrio eletrolítico e a concentração mental"
+    }
+]
