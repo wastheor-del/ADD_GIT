@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
         
       - name: Instalar Bats
-        run: sudo apt-get update && sudo apt-get intall -y bats
+        run: sudo apt-get update && sudo apt-get install -y bats
 
       - name: Varificar estrutura e scripts
         run: ls -la && bats --version
