@@ -5,21 +5,20 @@ on:
     branches:
       - main
   workflow_dispatch: # habiliatr o botão "Run workflow" no Github Actions
-jobs:
 
-   build:
+jobs:
+   test:
     runs-on: ubuntu-latest
     
     steps:
       - name: Checkout do código
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
+        
+      - name: Instalar Bats
+        run: sudo apt-get update && sudo apt-get intall -y bats
 
-      - name: Instalação do Node
-        uses: actions/setup-node@v7
-        with:
-          node-version: '24'
-      - name: Instalação das dependencias
-        run: npm install -g bats
+      - name: Varificar estrutura e scripts
+        run: ls -la && bats --version
 
-      - name: Rodar o build
-        run: npm run build
+      - name: Executar testes com Bats
+        run: bats .
